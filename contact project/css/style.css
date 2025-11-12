@@ -1,0 +1,40 @@
+.contact-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  border-radius: 10px;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.contact-row:hover,
+.contact-row:active {
+  background-color: #e0f7fa;
+  transform: scale(1.02);
+  cursor: pointer;
+}
+
+.contact-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+}
+
+.contact-img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+
+.call-btn {
+  text-decoration: none;
+  min-width: 40px;
+}
+
+.contact-link {
+  display: block;
+  width: 100%;
+  text-decoration: none;
+  color: inherit;
+}
